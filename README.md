@@ -1,5 +1,9 @@
 
-# 🌱 CROPIQ – Deep Learning Based Multi-Crop Disease Detection & Precision Spraying
+<p align="center">
+  <img src="assets/images/cropiq-banner.png"
+       alt="CropIQ - Deep Learning Based Multi-Crop Disease Detection & Precision Spraying"
+       width="100%">
+</p>
 
 An AI-powered agricultural rover that detects crop diseases, estimates infection severity using deep learning, and enables targeted pesticide spraying.
 
@@ -72,11 +76,7 @@ It uses computer vision to identify crop diseases, segments infected regions to 
   <img src="assets/images/cropiq-rover.jpeg" alt="CropIQ Rover Prototype" width="450">
 </p>
 
-## 🎥 Project Demonstration
 
-Watch the CROPIQ working prototype and AI-based disease detection demonstration.
-
-[▶ Watch Project Demo](YOUR_VIDEO_LINK_HERE)
 
 ## 🔧 Hardware Components
 
