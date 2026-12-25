@@ -68,7 +68,7 @@ It uses computer vision to identify crop diseases, segments infected regions to 
 ![Dashboard](assets/images/Dashboard.png.jpeg)
 
 ### Hardware Prototype
-![CROPIQ Rover](assets/images/cropiq-rover.jpg)
+![CROPIQ Rover](assets/images/cropiq-rover.jpeg)
 
 ## 🎥 Project Demonstration
 
