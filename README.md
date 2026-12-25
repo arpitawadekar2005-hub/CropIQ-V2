@@ -57,7 +57,7 @@ It uses computer vision to identify crop diseases, segments infected regions to 
 
 | Model | Task | Reported Performance |
 |---|---|---|
-| EfficientNetB0 | Disease Classification | 99.67% Test Accuracy |
+| EfficientNetB0 | Disease Classification | 96% Test Accuracy |
 | U-Net++ | Disease Segmentation | Infection-region localization |
 
 **Classification Dataset:**
@@ -100,4 +100,4 @@ It uses computer vision to identify crop diseases, segments infected regions to 
 
 ---
 
-⭐ If you find this project interesting, consider giving this repository a star!
+
