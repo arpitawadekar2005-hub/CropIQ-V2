@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="assets/images/cropiq-banner.png"
+  <img src="assets/images/cropiq-banner.png.png"
        alt="CropIQ - Deep Learning Based Multi-Crop Disease Detection & Precision Spraying"
        width="100%">
 </p>
