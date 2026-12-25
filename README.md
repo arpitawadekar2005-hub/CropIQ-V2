@@ -64,14 +64,8 @@ It uses computer vision to identify crop diseases, segments infected regions to 
 
 ## 🖼️ Project Screenshots
 
-### AI Disease Detection
-![Disease Detection](assets/images/disease-detection.png)
-
-### Image Segmentation
-![Image Segmentation](assets/images/segmentation.png)
-
 ### Web Dashboard
-![Dashboard](assets/images/dashboard.png)
+![Dashboard](assets/images/Dashboard.png.jpeg)
 
 ### Hardware Prototype
 ![CROPIQ Rover](assets/images/cropiq-rover.jpg)
